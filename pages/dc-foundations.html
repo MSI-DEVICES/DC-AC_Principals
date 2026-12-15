@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DC Foundations | FY9E 34</title><link rel="stylesheet" href="../styles.css"><link rel="icon" type="image/svg+xml" href="../favicon.svg"></head><body>
+<header class="topbar"><a class="brand" href="../index.html"><svg width="38" height="38" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="12" fill="#242021"/><path d="M12 62 C32 18 72 18 88 72 C70 30 36 30 22 65 Z" fill="#f8f4ee"/></svg><span><strong>Glasgow Clyde College</strong><small>HND Electronic Engineering · FY9E 34 DC and AC Principles</small></span></a><nav class="toplinks"><a href="../index.html">Unit overview</a><a href="../index.html#outcomes">Learning outcomes</a><a href="../index.html#course-map">Learning resources</a><a href="../index.html#assessment">Practical &amp; assessment</a><a href="phasor-lab.html">Phasor lab</a></nav></header>
+<div class="layout"><aside class="sidebar"><h2>Course units</h2><a href="../index.html">Course overview</a><a class="active" href="dc-foundations.html">1. DC foundations</a><a href="fields-waves.html">2. Fields & waveforms</a><a href="dc-networks.html">3. DC networks</a><a href="capacitors-transients.html">4. Capacitors & transients</a><a href="ac-complex.html">5. AC & complex notation</a><a href="rlc-series.html">6. Series RLC</a><a href="series-parallel.html">7. Series–parallel AC</a><a href="phasor-lab.html">8. Phasor lab</a><a href="quiz.html">9. Assessment quiz</a></aside>
+<main id="main"><div class="lesson-header"><span class="eyebrow">Outcome 1 · Topic 1</span><h1>DC foundations</h1><p>Electrical quantities, passive components and fundamental circuit laws.</p></div>
+<article class="lesson">
+<div class="toc"><a href="#quantities">Quantities</a><a href="#components">Components</a><a href="#ohm">Ohm's law</a><a href="#kirchhoff">Kirchhoff</a><a href="#practice">Practice</a></div>
+<h2 id="quantities">1. Electrical quantities</h2>
+<div class="table-wrap"><table><thead><tr><th>Quantity</th><th>Definition</th><th>Unit</th><th>Formula</th></tr></thead><tbody>
+<tr><td>Charge</td><td>Property that causes electrical forces</td><td>coulomb (C)</td><td>Q = It</td></tr>
+<tr><td>Current</td><td>Rate of flow of charge</td><td>ampere (A)</td><td>I = Q/t</td></tr>
+<tr><td>EMF</td><td>Energy supplied per unit charge around a circuit</td><td>volt (V)</td><td>E = W/Q</td></tr>
+<tr><td>Voltage</td><td>Potential difference or energy transferred per unit charge</td><td>volt (V)</td><td>V = W/Q</td></tr>
+<tr><td>Resistance</td><td>Opposition to current in a DC circuit</td><td>ohm (Ω)</td><td>R = V/I</td></tr>
+<tr><td>Inductance</td><td>Property that opposes change of current</td><td>henry (H)</td><td>L = NΦ/I</td></tr>
+<tr><td>Capacitance</td><td>Ability to store charge at a voltage</td><td>farad (F)</td><td>C = Q/V</td></tr>
+</tbody></table></div>
+<div class="callout"><strong>Direction and sign:</strong> Conventional current is shown from higher potential to lower potential. Electron flow is in the opposite direction.</div>
+<h2 id="components">2. Resistors, inductors and capacitors</h2>
+<div class="two-col">
+<div><h3>Resistor</h3><p>Dissipates energy as heat. Series and parallel combinations are used for limiting current, voltage division and loading.</p><div class="formula">P = VI = I²R = V²/R</div></div>
+<div><h3>Inductor</h3><p>Stores energy in a magnetic field. DC steady state is ideally a short circuit; current cannot change instantaneously.</p><div class="formula">W = ½LI²</div></div>
+</div>
+<div class="two-col"><div><h3>Capacitor</h3><p>Stores energy in an electric field. DC steady state is ideally an open circuit; voltage cannot change instantaneously.</p><div class="formula">W = ½CV² = ½QV</div></div><div class="callout"><strong>Component types and tolerance</strong><br>Resistors may be fixed or variable; inductors may be air-core or magnetic-core; capacitors may be ceramic, film or electrolytic (observe polarity where applicable). Tolerance is the permitted deviation from nominal value: a 1 kΩ ±5% resistor is between 950 Ω and 1 050 Ω.</div></div>
+<div class="diagram"><svg viewBox="0 0 780 150" role="img" aria-label="Resistor, inductor and capacitor symbols"><g fill="none" stroke="#172033" stroke-width="4"><path d="M20 75h80l15-28 30 56 30-56 30 56 30-56 15 28h80"/><path d="M360 75h50c0-35 55-35 55 0s55-35 55 0c0-35 55-35 55 0h105"/><path d="M690 75h20M750 75h10M720 45v60M740 45v60"/></g><text x="120" y="135" text-anchor="middle" font-weight="700">Resistor</text><text x="465" y="135" text-anchor="middle" font-weight="700">Inductor</text><text x="740" y="135" text-anchor="middle" font-weight="700">Capacitor</text></svg></div>
+<h2 id="ohm">3. Ohm's law</h2>
+<div class="formula">V = IR &nbsp;&nbsp;&nbsp; I = V/R &nbsp;&nbsp;&nbsp; R = V/I</div>
+<div class="worked"><h3>Worked example</h3><ol><li>A resistor carries 24 mA at 12 V.</li><li>R = V/I = 12/(24×10<sup>−3</sup>) = <strong>500 Ω</strong>.</li><li>P = VI = 12(0.024) = <strong>0.288 W</strong>.</li></ol></div>
+<h2 id="kirchhoff">4. Kirchhoff's laws</h2>
+<div class="two-col"><div class="callout"><strong>KCL:</strong> The sum of currents entering a node equals the sum leaving the node. ΣI = 0.</div><div class="callout"><strong>KVL:</strong> The algebraic sum of voltage rises and drops around a closed loop is zero. ΣV = 0.</div></div>
+<h2 id="practice">5. Self-check</h2>
+<ul class="checklist"><li><label><input type="checkbox"> State the definitions of charge, current and voltage.</label></li><li><label><input type="checkbox"> Rearrange V = IR for all three variables.</label></li><li><label><input type="checkbox"> Write KCL and KVL equations for a simple circuit.</label></li><li><label><input type="checkbox"> Calculate energy and power for a DC load.</label></li></ul>
+<p><a class="button" href="fields-waves.html">Next: Fields and waveforms</a></p>
+</article></main></div><footer class="footer">FY9E 34 · Outcome 1</footer><script src="../script.js"></script></body></html>
