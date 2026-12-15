@@ -41,6 +41,35 @@ document.querySelectorAll('.quiz-check').forEach(button => {
   });
 });
 
+// Numerical circuit-network questions
+document.querySelectorAll('.numeric-check').forEach(button => {
+  button.addEventListener('click', () => {
+    const group = button.closest('.numeric-question');
+    const answers = [...group.querySelectorAll('.numeric-answer')];
+    let correctCount = 0;
+    answers.forEach(input => {
+      const result = input.parentElement.querySelector('.quiz-result');
+      const value = Number(input.value);
+      if (input.value.trim() === '' || !Number.isFinite(value)) {
+        result.textContent = 'Enter a numerical answer.';
+        result.className = 'quiz-result incorrect';
+        return;
+      }
+      const expected = Number(input.dataset.answer);
+      const tolerance = Number(input.dataset.tolerance || 0.01);
+      if (Math.abs(value - expected) <= tolerance) {
+        result.textContent = 'Correct.';
+        result.className = 'quiz-result correct';
+        correctCount += 1;
+      } else {
+        result.textContent = 'Not quite. Recheck the network reduction and units.';
+        result.className = 'quiz-result incorrect';
+      }
+    });
+    group.querySelector('.numeric-scores').textContent = `${correctCount} of ${answers.length} correct.`;
+  });
+});
+
 // Interactive series-RLC phasor laboratory
 const canvas = document.getElementById('phasorCanvas');
 if (canvas) {
